@@ -1,0 +1,31 @@
+    label{
+        display: flex;
+        flex-direction: column;
+    }
+    .textArea{
+        width: 15rem;
+        height: 4em;
+        padding: 1rem;
+        align-content: center;
+        border-radius: 1rem;
+        margin: 0 0 1rem ;
+        resize: none;
+    }
+    .divButton{
+        display: flex;
+        justify-content: space-between;
+    }
+    .button{
+        height: 2rem;
+        width: 5rem;
+        border-radius:0.5rem;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    .buttonAdd{
+        background-color: #2196F3;
+    }
+    .buttonCancel{
+        background-color: rgb(202 202 202 / 18%);
+    }
